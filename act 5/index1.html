@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Sitio web</title>
+<style>
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+font-family: Arial, sans-serif;
+font-size: 1rem;
+color: #333;
+}
+
+header {
+background-color: #2c3e50;
+color: white;
+padding: 1rem;
+text-align: center;
+}
+
+nav {
+background-color: #34495e;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 0.5rem;
+padding: 1rem;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+padding: 0.4rem 1rem;
+width: 100%;
+text-align: center;
+}
+
+nav a:hover {
+background-color: #1abc9c;
+}
+
+.contenedor-principal {
+display: flex;
+flex-direction: column;
+gap: 1rem;
+padding: 1rem;
+}
+
+main {
+background-color: #ecf0f1;
+padding: 1.5rem;
+border-radius: 6px;
+}
+
+aside {
+background-color: #fdebd0;
+padding: 1.5rem;
+border-radius: 6px;
+}
+
+footer {
+background-color: #2c3e50;
+color: white;
+text-align: center;
+padding: 1rem;
+margin-top: 1rem;
+}
+
+@media (min-width: 768px) {
+nav {
+flex-direction: row;
+justify-content: center;
+}
+
+.contenedor-principal {
+flex-direction: row;
+}
+
+main {
+flex: 2;
+}
+
+aside {
+flex: 1;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Mi Sitio web</h1>
+</header>
+<nav>
+<a href="#">Inicio</a>
+<a href="#">Acerca de</a>
+<a href="#">Contacto</a>
+</nav>
+<div class="contenedor-principal">
+<main>
+<h2>Contenido Principal</h2>
+<p>Aquí va la información más importante.</p>
+</main>
+<aside>
+<h3>Barra lateral</h3>
+<p>Información adicional</p>
+</aside>
+</div>
+<footer>
+<p>© 2026 Mi Sitio web</p>
+</footer>
+</body>
+</html>

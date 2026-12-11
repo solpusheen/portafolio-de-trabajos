@@ -1,0 +1,19 @@
+body{
+  font-family:Tahoma;
+  font-size:12px;
+}
+
+section{
+  padding: 10px;
+  width:550px;
+  border-color:#666;
+  border-style:solid;
+}
+
+h1{
+  color:#09F;
+}
+
+p{
+  color:#666;
+}
